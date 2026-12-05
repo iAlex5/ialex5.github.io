@@ -17,7 +17,8 @@
         "description": {
             "en": "Count your sushi pieces and track your meals with Sushi Meter!",
             "it": "Conta i tuoi pezzi di sushi e traccia i tuoi pasti con Sushi Meter!"
-        }
+        },
+        "promotable": true
     },
     {
         "id": "com.ialex5.driveTracker",
