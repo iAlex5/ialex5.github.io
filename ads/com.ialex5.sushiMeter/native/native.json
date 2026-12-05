@@ -2,7 +2,7 @@
   "title": "SushiMeter",
   "body": "Count every piece of sushi by category and track your all-you-can-eat totals and history.",
   "cta": "Install",
-  "icon": "../../img/SushiMeter.png",
+  "icon": "../../../img/SushiMeter.png",
   "main": "main.jpg",
   "badge": "Ad"
 }
