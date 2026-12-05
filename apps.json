@@ -18,7 +18,7 @@
             "en": "Count your sushi pieces and track your meals with Sushi Meter!",
             "it": "Conta i tuoi pezzi di sushi e traccia i tuoi pasti con Sushi Meter!"
         },
-        "interstitialImage": "final_reel.mp4",
+        "interstitialFile": "final_reel.mp4",
         "adTypes": ["interstitial", "native"]
     },
     {
