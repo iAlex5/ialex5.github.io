@@ -1,0 +1,50 @@
+{
+  "asusz01qd": {
+    "id": "164623",
+    "name": "ROG Phone"
+  },
+  "asusi001d": {
+    "id": "165230",
+    "name": "ROG Phone II"
+  },
+  "asusi003d": {
+    "id": "193599",
+    "secondaryID": "193561",
+    "name": "ROG Phone 3 Strix Edition",
+    "secondaryName": "ROG Phone 3"
+  },
+  "asusi005d": {
+    "id": "197934",
+    "secondaryID": "200308",
+    "name": "ROG Phone 5 Ultimate",
+    "secondaryName": "ROG Phone 5s"
+  },
+  "asusai2201": {
+    "id": "205277",
+    "secondaryID": "206112",
+    "name": "ROG Phone 6 BATMAN Edition",
+    "secondaryName": "ROG Phone 6 Diablo Immortal Edition"
+  },
+  "asusai2203": {
+    "id": "204888",
+    "secondaryID": "204854",
+    "name": "ROG Phone 6D",
+    "secondaryName": "ROG Phone 6D Ultimate"
+  },
+  "asusai2205": {
+    "id": "218514",
+    "name": "ROG Phone 7"
+  },
+  "asusai2401": {
+    "id": "227389",
+    "secondaryID": "227390",
+    "name": "ROG Phone 8",
+    "secondaryName": "ROG Phone 8 Pro"
+  },
+  "asusai2501": {
+    "id": "233896",
+    "secondaryID": "233908",
+    "name": "ROG Phone 9",
+    "secondaryName": "ROG Phone 9 Pro"
+  }
+}
