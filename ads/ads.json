@@ -1,0 +1,32 @@
+[
+    {
+        "id": "com.ialex5.sushiMeter",
+        "bannerImages": ["/ads/com.ialex5.sushiMeter/banner.png"],
+        "interstitialFiles": ["/ads/com.ialex5.sushiMeter/interstitial.jpg"], 
+        "nativeConfigs": [
+            {
+                "title": "SushiMeter",
+                "body": "Count every piece of sushi by category and track your all-you-can-eat totals and history.",
+                "cta": "Install",
+                "icon": "/img/SushiMeter.png",
+                "main": "/ads/com.ialex5.sushiMeter/native/main.jpg",
+                "badge": "Ad"
+            }
+        ]
+    },
+    {
+        "id": "com.ialex5.driveTracker",
+        "bannerImages": ["/ads/com.ialex5.driveTracker/banner.png"],
+        "interstitialFiles": ["/ads/com.ialex5.driveTracker/interstitial.jpg"], 
+        "nativeConfigs": [
+            {
+                "title": "Drive Tracker",
+                "body": "Crave speed? Log road trips, routes, distance and top speed.",
+                "cta": "Install",
+                "icon": "/img/DriveTracker.png",
+                "main": "/ads/com.ialex5.driveTracker/native/main.mp4",
+                "badge": "Ad"
+            }
+        ]
+    }
+]
