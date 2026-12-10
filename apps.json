@@ -8,7 +8,8 @@
             "en": "Keep your Rog Phone always updated to the last available version",
             "it": "Tieni sempre aggiornato il tuo Rog Phone all'ultima versione disponibile"
         },
-        "priorityPromotion": false
+        "priorityPromotion": false,
+        "lastVersion": "2.5.1"
     },
     {
         "id": "com.ialex5.sushiMeter",
@@ -19,7 +20,8 @@
             "en": "Count your sushi pieces and track your meals with Sushi Meter!",
             "it": "Conta i tuoi pezzi di sushi e traccia i tuoi pasti con Sushi Meter!"
         },
-        "adTypes": ["interstitial", "native", "banner"]
+        "adTypes": ["interstitial", "native", "banner"],
+        "lastVersion": "1.4.1"
     },
     {
         "id": "com.ialex5.driveTracker",
@@ -31,7 +33,7 @@
             "it": "Registra i tuoi viaggi, visualizza statistiche e monitora guida e velocità."
         },
         "adTypes": ["interstitial", "native", "banner"],
-        "lastVersion": "1.3.0"
+        "lastVersion": "2.2.1"
     },
     {
         "id": "com.ialex5.icsImporter",
@@ -41,7 +43,8 @@
         "description": {
             "en": "Import .ics files to your Google Calendar easily and quickly.",
             "it": "Importa file .ics nel tuo Google Calendar facilmente e velocemente."
-        }
+        },
+        "lastVersion": "1.1.0"
     },
     {
         "id": "com.ialex5.telesearch",
@@ -51,6 +54,7 @@
         "description": {
             "en": "Search in your Telegram chats easily and quickly.",
             "it": "Cerca tra le tue chat Telegram facilmente e velocemente."
-        }
+        },
+        "lastVersion": "1.2.1"
     }
 ]
