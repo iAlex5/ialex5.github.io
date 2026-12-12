@@ -1,0 +1,9 @@
+{
+    "interstitialPolicy": {
+        "minIntervalSec": 120,
+        "maxPerSession": 3,
+        "maxPerDay": 6,
+        "warmupSec": 30
+    },
+    "apps": {}
+}
