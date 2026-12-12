@@ -1,9 +1,15 @@
 {
     "interstitialPolicy": {
         "minIntervalSec": 120,
-        "maxPerSession": 3,
-        "maxPerDay": 6,
-        "warmupSec": 30
+        "maxPerSession": 10,
+        "maxPerDay": 100,
+        "warmupSec": 0
     },
-    "apps": {}
+    "apps": {
+        "com.ialex5.telesearch": {
+            "interstitialPolicy": {
+                "warmupSec": 30
+            }
+        }
+    }
 }
