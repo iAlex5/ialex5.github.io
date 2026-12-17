@@ -24,11 +24,11 @@
         <!-- English Content -->
         <div id="policy-en">
             <h1>🔒 Privacy Policy – TeleSearch</h1>
-            <p><strong>Effective Date: March 1, 2026</strong></p>
+            <p><strong>Effective Date: December 17, 2026</strong></p>
             <p>Thank you for using TeleSearch. Your privacy is very important to us, and we are committed to being transparent about how your information is handled.</p>
             
             <p><strong>In short:</strong><br>
-            TeleSearch is a specialized Android client that connects directly to Telegram's servers using the official Telegram Database Library (TDLib). The app does not store your messages or personal information on external servers. All operations occur locally on your device. The app displays advertisements using Google AdMob, which collects device and usage information, and we use Google's User Messaging Platform (UMP) to obtain GDPR-compliant consent.</p>
+            TeleSearch is a specialized Android client that connects directly to Telegram's servers using the official Telegram Database Library (TDLib). The app does not store your messages or personal information on external servers. All operations occur locally on your device. The app displays advertisements using Google AdMob, which collects device and usage information, and we use Google's User Messaging Platform (UMP) to obtain GDPR-compliant consent. We also use Google Firebase (Crashlytics and Analytics) for technical crash diagnostics and strictly anonymous, aggregated telemetry to monitor application stability and performance without any user or device identifiers and without transmitting Telegram data.</p>
 
             <section>
                 <h2>1. What This App Does</h2>
@@ -63,6 +63,24 @@
                     <li>Network information (carrier, connection type)</li>
                 </ul>
                 <p><strong>Important:</strong> Your Telegram messages and account data are <em>never</em> used or shared for advertising purposes. AdMob data is collected independently. For users in the EU/EEA, a GDPR-compliant consent management mechanism (Google UMP SDK) is presented before any ad data is collected.</p>
+
+                <h3>2.4 Crash Reporting and Diagnostics (Google Firebase Crashlytics)</h3>
+                <p>To detect, diagnose, and resolve technical errors and ensure application stability, TeleSearch integrates Firebase Crashlytics. When a crash or fatal error occurs, only the following technical diagnostic information is transmitted:</p>
+                <ul>
+                    <li>Crash logs and stack traces detailing the exact point of failure in the software code.</li>
+                    <li>Device state at the time of the crash (device manufacturer and model, operating system version, orientation, free RAM, and storage space).</li>
+                </ul>
+                <p>Firebase Crashlytics does not collect any user or device identifiers, personally identifying information (such as your name, email, phone number, or IP address), or any Telegram messages, chats, or search history. Processing is based on our legitimate interest in maintaining software quality, reliability, and security.</p>
+
+                <h3>2.5 App Telemetry and Usage Metrics (Google Firebase Analytics)</h3>
+                <p>To understand aggregate feature usage patterns, measure general app performance, and improve the user experience, TeleSearch collects strictly anonymous, aggregated metrics via Google Firebase Analytics under strict GDPR privacy controls:</p>
+                <ul>
+                    <li><strong>No Identifiers of Any Kind:</strong> The user ID feature (<code>setUserId()</code>) is disabled. No user identifiers, device identifiers, persistent identifiers, or personal user profiles are generated, collected, or stored.</li>
+                    <li><strong>No Telegram Data:</strong> Your Telegram chats, messages, folders, account details, and search queries are strictly processed locally and are <em>never</em> sent to Firebase Analytics.</li>
+                    <li><strong>No Advertising ID or Ad Personalization:</strong> Collection of the Google Advertising ID (GAID) is disabled and never associated with analytics events.</li>
+                    <li><strong>Aggregated Metrics Only:</strong> Only anonymous, aggregated usage metrics (such as app opens and general feature interactions) are collected, without any personally identifiable or sensitive information.</li>
+                </ul>
+                <p>Data is processed on the legal basis of our legitimate interest in optimizing application usability, reliability, and stability, protected by full aggregation and the complete absence of identifiers.</p>
             </section>
 
             <section>
@@ -70,6 +88,8 @@
                 <p>Your information is used solely to provide and support the app's functionality:</p>
                 <ul>
                     <li><strong>App Functionality:</strong> Telegram authentication is used to establish your session, and chat/message data is queried locally on your device to execute searches as requested by you.</li>
+                    <li><strong>Technical Diagnostics &amp; Bug Fixing:</strong> Firebase Crashlytics processes crash reports and device diagnostics to identify, debug, and fix software defects.</li>
+                    <li><strong>Aggregate Usage Analytics:</strong> Firebase Analytics processes anonymous, aggregated feature usage metrics to improve application usability, performance, and stability.</li>
                     <li><strong>Advertising:</strong> AdMob uses advertising identifiers to serve, limit, and personalize ads, subject to your choices and consent.</li>
                 </ul>
             </section>
@@ -82,6 +102,12 @@
                         <br><strong>Provider:</strong> Telegram
                         <br><strong>Purpose:</strong> Authentication, fetching chats/messages, and performing searches
                         <br><strong>Privacy Policy:</strong> <a href="https://telegram.org/privacy" target="_blank">https://telegram.org/privacy</a>
+                    </li>
+                    <li><strong>Google Firebase (Crashlytics &amp; Analytics)</strong>
+                        <br><strong>Provider:</strong> Google LLC / Google Ireland Limited
+                        <br><strong>Purpose:</strong> Error diagnosis, crash reporting, application stability, and anonymous aggregated feature telemetry
+                        <br><strong>Firebase Privacy Policy:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>
+                        <br><strong>Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>
                     </li>
                     <li><strong>Google AdMob (Advertising)</strong>
                         <br><strong>Provider:</strong> Google LLC / Google Ireland Limited
@@ -105,18 +131,18 @@
                 <ul>
                     <li><strong>Encrypted Database:</strong> TDLib database uses AES encryption tied to the Android KeyStore.</li>
                     <li><strong>App Sandbox:</strong> Android's isolation environment keeps local database storage secure.</li>
-                    <li><strong>Encrypted Connections:</strong> All network traffic to Telegram and AdMob is fully encrypted via TLS/HTTPS.</li>
+                    <li><strong>Encrypted Connections:</strong> All network traffic to Telegram, crash diagnostics (Crashlytics), anonymous telemetry (Analytics), and AdMob is fully encrypted via TLS/HTTPS.</li>
                 </ul>
 
                 <h3>5.4 Data Retention</h3>
-                <p>All Telegram session data remains on your device. Logging out inside the app's Navigation Drawer will terminate the local TDLib session and securely clear the local encrypted database from your device. You can also revoke TeleSearch's session at any time from the official Telegram app's "Devices" settings. AdMob data retention is governed by Google's Privacy Policy.</p>
+                <p>All Telegram session data remains on your device. Logging out inside the app's Navigation Drawer will terminate the local TDLib session and securely clear the local encrypted database from your device. You can also revoke TeleSearch's session at any time from the official Telegram app's "Devices" settings. AdMob data retention is governed by Google's Privacy Policy. Firebase Crashlytics retains crash logs for up to 90 days before deletion, and Firebase Analytics metrics are aggregated and retained according to standard Google Firebase policies.</p>
             </section>
 
             <section>
                 <h2>6. Permissions Required</h2>
                 <p>The app requests the following permissions:</p>
                 <ul>
-                    <li><strong>Internet Access & Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to connect to Telegram's servers, display ads, and verify consent choices.</li>
+                    <li><strong>Internet Access & Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to connect to Telegram's servers, transmit crash reports (Crashlytics), send anonymous aggregated telemetry (Firebase Analytics), display ads, and verify consent choices.</li>
                     <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Required by Google AdMob on Android 13+ to access the advertising ID.</li>
                 </ul>
             </section>
@@ -149,11 +175,11 @@
                 <ul>
                     <li><strong>Performance of a Contract (Art. 6(1)(b) GDPR):</strong> To authenticate your Telegram account (via phone number and OTP/2FA), retrieve your chat list, messages, and folders, and perform local searches using TDLib as requested by you. This data is processed locally on your device.</li>
                     <li><strong>User Consent (Art. 6(1)(a) GDPR):</strong> To display personalized or non-personalized advertisements via Google AdMob, gathered through the Google User Messaging Platform (UMP) SDK. You can withdraw your consent at any time.</li>
-                    <li><strong>Legitimate Interest (Art. 6(1)(f) GDPR):</strong> For maintaining app security, preventing fraud, and conducting basic ad operations (such as frequency capping).</li>
+                    <li><strong>Legitimate Interest (Art. 6(1)(f) GDPR):</strong> For maintaining app security, preventing fraud, diagnosing crashes and fixing software errors via Firebase Crashlytics, analyzing anonymous and aggregated usage metrics via Firebase Analytics (without any identifiers and without Telegram data), and conducting basic ad operations (such as frequency capping).</li>
                 </ul>
 
                 <h3>9.3 International Data Transfers</h3>
-                <p>Information processed by third-party services like Google AdMob may be transferred to, and stored in, countries outside the EEA, including the United States. Google relies on Standard Contractual Clauses (SCCs) approved by the European Commission and is certified under the EU-US Data Privacy Framework to guarantee a compliant level of data protection. Similarly, your Telegram connection involves data transmission directly to Telegram's global servers.</p>
+                <p>Information processed by third-party services like Google AdMob and Google Firebase (Crashlytics &amp; Analytics) may be transferred to, and stored in, countries outside the EEA, including the United States. Google relies on Standard Contractual Clauses (SCCs) approved by the European Commission and is certified under the EU-US Data Privacy Framework to guarantee a compliant level of data protection. Similarly, your Telegram connection involves data transmission directly to Telegram's global servers.</p>
 
                 <h3>9.4 Your Rights Under GDPR</h3>
                 <p>As a data subject, you have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20), objection (Art. 21), and the right to withdraw consent (Art. 7(3)) at any time. To exercise these rights, you can log out from the app, clear your app data, or contact the Data Controller's email.</p>
@@ -189,11 +215,11 @@
         <!-- Italian Content -->
         <div id="policy-it" style="display: none;">
             <h1>🔒 Informativa sulla Privacy – TeleSearch</h1>
-            <p><strong>Data di entrata in vigore: 1 Marzo 2026</strong></p>
+            <p><strong>Data di entrata in vigore: 17 Dicembre 2026</strong></p>
             <p>Grazie per aver scelto TeleSearch. La tua privacy è molto importante per noi e ci impegniamo ad essere trasparenti su come vengono gestite le tue informazioni.</p>
             
             <p><strong>In breve:</strong><br>
-            TeleSearch è un client Android specializzato che si connette direttamente ai server di Telegram utilizzando la libreria ufficiale Telegram Database Library (TDLib). L'app non memorizza i tuoi messaggi o le informazioni personali su server esterni. Tutte le operazioni avvengono localmente sul tuo dispositivo. L'app mostra annunci pubblicitari tramite Google AdMob, che raccoglie informazioni sul dispositivo e sull'utilizzo, e utilizziamo la User Messaging Platform (UMP) di Google per raccogliere il consenso conforme al GDPR.</p>
+            TeleSearch è un client Android specializzato che si connette direttamente ai server di Telegram utilizzando la libreria ufficiale Telegram Database Library (TDLib). L'app non memorizza i tuoi messaggi o le informazioni personali su server esterni. Tutte le operazioni avvengono localmente sul tuo dispositivo. L'app mostra annunci pubblicitari tramite Google AdMob, che raccoglie informazioni sul dispositivo e sull'utilizzo, e utilizziamo la User Messaging Platform (UMP) di Google per raccogliere il consenso conforme al GDPR. Utilizziamo inoltre Google Firebase (Crashlytics e Analytics) per la diagnosi tecnica dei crash e per raccogliere metriche di telemetria esclusivamente aggregate e anonime per monitorare la stabilità e le prestazioni dell'app, senza alcun tipo di identificativo e senza trasmettere dati Telegram.</p>
 
             <section>
                 <h2>1. Cosa Fa Questa App</h2>
@@ -228,6 +254,24 @@
                     <li>Informazioni sulla rete (operatore telefonico, tipo di connessione)</li>
                 </ul>
                 <p><strong>Important:</strong> I tuoi messaggi Telegram e i dati dell'account non vengono <em>mai</em> utilizzati o condivisi per scopi pubblicitari. I dati di AdMob sono raccolti in modo indipendente. Per gli utenti dell'UE/SEE, viene presentato un modulo conforme al GDPR (Google UMP SDK) per il consenso prima della raccolta dei dati.</p>
+
+                <h3>2.4 Segnalazione Crash e Diagnostica (Google Firebase Crashlytics)</h3>
+                <p>Per rilevare, diagnosticare e risolvere errori tecnici e garantire la stabilità dell'applicazione, TeleSearch integra Firebase Crashlytics. In caso di arresto anomalo o errore critico, vengono raccolte e trasmesse esclusivamente le seguenti informazioni tecniche:</p>
+                <ul>
+                    <li>Log di crash e stack trace relativi all'errore, che consentono di identificare con precisione la riga di codice e il componente interessato dal problema.</li>
+                    <li>Stato tecnico del dispositivo al momento del crash (produttore, modello, versione del sistema operativo, orientamento dello schermo, memoria RAM disponibile e spazio di archiviazione).</li>
+                </ul>
+                <p>Firebase Crashlytics non raccoglie alcun tipo di identificativo utente o dispositivo, dati personali identificativi (quali nome, cognome, indirizzo email, numero di telefono o IP) né messaggi, chat o cronologia delle ricerche Telegram. La base giuridica del trattamento è il legittimo interesse a garantire l'affidabilità, la sicurezza e il funzionamento dell'applicazione.</p>
+
+                <h3>2.5 Metriche di Utilizzo e Telemetria (Google Firebase Analytics)</h3>
+                <p>Per comprendere l'uso generale delle funzionalità dell'applicazione e ottimizzare l'esperienza d'uso, TeleSearch raccoglie esclusivamente metriche anonime e aggregate tramite Google Firebase Analytics, nel rispetto delle norme GDPR:</p>
+                <ul>
+                    <li><strong>Nessun Tipo di Identificativo:</strong> L'identificatore utente (<code>setUserId()</code>) è disabilitato. Nessun identificatore utente, identificatore del dispositivo, identificatore persistente o profilo individuale viene generato, raccolto o memorizzato.</li>
+                    <li><strong>Nessun Dato Telegram:</strong> Le tue chat, messaggi, cartelle, dati dell'account e query di ricerca Telegram sono elaborati unicamente in locale sul dispositivo e <em>non vengono mai inviati</em> a Firebase Analytics.</li>
+                    <li><strong>Disattivazione Personalizzazione Annunci:</strong> La raccolta del Google Advertising ID (GAID) è disattivata e non viene associata agli eventi analitici.</li>
+                    <li><strong>Solo Metriche Aggregate:</strong> Vengono raccolte esclusivamente metriche aggregate e anonimizzate (come aperture dell'app e interazioni generali con le funzionalità), senza dati personali o sensibili.</li>
+                </ul>
+                <p>La base giuridica del trattamento è il legittimo interesse volto al miglioramento continuo e alla stabilità del servizio, in virtù dell'aggregazione completa dei dati e dell'assenza totale di identificativi.</p>
             </section>
 
             <section>
@@ -235,6 +279,8 @@
                 <p>Le tue informazioni vengono utilizzate esclusivamente per fornire e supportare le funzionalità dell'app:</p>
                 <ul>
                     <li><strong>Funzionalità dell'App:</strong> L'autenticazione Telegram è utilizzata per stabilire la sessione, e i dati di chat/messaggi vengono interrogati localmente sul tuo dispositivo per eseguire le ricerche su tua esplicita richiesta.</li>
+                    <li><strong>Diagnosi Tecnica e Risoluzione Errori:</strong> Firebase Crashlytics elabora i log di errore e la diagnostica del dispositivo per individuare, analizzare e correggere bug e arresti anomali.</li>
+                    <li><strong>Metriche e Analisi Aggregate:</strong> Firebase Analytics elabora dati statistici anonimi e aggregati sull'uso delle funzioni per ottimizzare le prestazioni e l'usabilità.</li>
                     <li><strong>Pubblicità:</strong> AdMob utilizza gli identificatori pubblicitari per pubblicare, limitare e personalizzare gli annunci, in conformità con le tue scelte e il tuo consenso.</li>
                 </ul>
             </section>
@@ -247,6 +293,12 @@
                         <br><strong>Fornitore:</strong> Telegram
                         <br><strong>Scopo:</strong> Autenticazione, recupero chat/messaggi ed esecuzione delle ricerche
                         <br><strong>Informativa sulla Privacy:</strong> <a href="https://telegram.org/privacy" target="_blank">https://telegram.org/privacy</a>
+                    </li>
+                    <li><strong>Google Firebase (Crashlytics e Analytics)</strong>
+                        <br><strong>Fornitore:</strong> Google LLC / Google Ireland Limited
+                        <br><strong>Scopo:</strong> Diagnosi degli errori tecnici, stabilità dell'applicazione e raccolta di metriche di utilizzo anonime e aggregate
+                        <br><strong>Informativa sulla Privacy di Firebase:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>
+                        <br><strong>Informativa sulla Privacy di Google:</strong> <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>
                     </li>
                     <li><strong>Google AdMob (Pubblicità)</strong>
                         <br><strong>Fornitore:</strong> Google LLC / Google Ireland Limited
@@ -270,18 +322,18 @@
                 <ul>
                     <li><strong>Database Crittografato:</strong> Il database TDLib utilizza la crittografia AES associata all'Android KeyStore.</li>
                     <li><strong>Sandbox dell'App:</strong> L'ambiente di isolamento di Android garantisce la sicurezza dell'archiviazione locale del database.</li>
-                    <li><strong>Connessioni Crittografate:</strong> Tutto il traffico di rete verso Telegram e AdMob è completamente crittografato tramite TLS/HTTPS.</li>
+                    <li><strong>Connessioni Crittografate:</strong> Tutto il traffico di rete verso Telegram, i report di arresto anomalo (Crashlytics), la telemetria anonima (Analytics) e AdMob è completamente crittografato tramite TLS/HTTPS.</li>
                 </ul>
 
                 <h3>5.4 Conservazione dei Dati</h3>
-                <p>Tutti i dati della sessione Telegram rimangono sul tuo dispositivo. La disconnessione (logout) all'interno del menu laterale dell'app terminerà la sessione TDLib locale ed eliminerà in modo sicuro il database locale crittografato dal tuo dispositivo. Puoi anche revocare la sessione di TeleSearch da remoto nelle impostazioni dei "Dispositivi" all'interno dell'app ufficiale di Telegram. La conservazione dei dati di AdMob è regolata dalla Privacy Policy di Google.</p>
+                <p>Tutti i dati della sessione Telegram rimangono sul tuo dispositivo. La disconnessione (logout) all'interno del menu laterale dell'app terminerà la sessione TDLib locale ed eliminerà in modo sicuro il database locale crittografato dal tuo dispositivo. Puoi anche revocare la sessione di TeleSearch da remoto nelle impostazioni dei "Dispositivi" all'interno dell'app ufficiale di Telegram. La conservazione dei dati di AdMob è regolata dalla Privacy Policy di Google. I log di crash di Firebase Crashlytics vengono conservati per un massimo di 90 giorni prima della cancellazione automatica, mentre le metriche aggregate di Firebase Analytics sono conservate secondo i termini standard di Google Firebase.</p>
             </section>
 
             <section>
                 <h2>6. Permessi Richiesti</h2>
                 <p>L'app richiede i seguenti permessi:</p>
                 <ul>
-                    <li><strong>Accesso a Internet e Stato della Rete (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Necessario per connettersi ai server di Telegram, visualizzare annunci pubblicitari e verificare le scelte di consenso.</li>
+                    <li><strong>Accesso a Internet e Stato della Rete (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Necessario per connettersi ai server di Telegram, trasmettere log di errore (Crashlytics) e telemetria anonima aggregata (Firebase Analytics), visualizzare annunci pubblicitari e verificare le scelte di consenso.</li>
                     <li><strong>ID Pubblicitario (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Richiesto da Google AdMob su Android 13+ per accedere all'ID pubblicitario dell'utente.</li>
                 </ul>
             </section>
@@ -314,11 +366,11 @@
                 <ul>
                     <li><strong>Esecuzione di un Contratto (Art. 6(1)(b) GDPR):</strong> Per autenticare il tuo account Telegram (tramite numero di telefono e OTP/2FA), recuperare l'elenco chat, messaggi e cartelle, ed eseguire ricerche locali tramite TDLib su tua esplicita richiesta. Questi dati vengono elaborati localmente sul tuo dispositivo.</li>
                     <li><strong>Consenso dell'Utente (Art. 6(1)(a) GDPR):</strong> Per visualizzare annunci pubblicitari personalizzati o non personalizzati tramite Google AdMob, raccolto all'avvio dell'app tramite la User Messaging Platform (UMP) di Google. Puoi revocare il consenso in qualsiasi momento.</li>
-                    <li><strong>Legittimo Interesse (Art. 6(1)(f) GDPR):</strong> Per garantire la sicurezza dell'app, prevenire frodi e gestire operazioni pubblicitarie di base (come il limite di frequenza).</li>
+                    <li><strong>Legittimo Interesse (Art. 6(1)(f) GDPR):</strong> Per garantire la sicurezza dell'app, diagnosticare crash e risolvere errori software tramite Firebase Crashlytics, analizzare metriche di utilizzo anonime e aggregate tramite Firebase Analytics (senza alcun tipo di identificativo e senza dati Telegram), prevenire frodi e gestire operazioni pubblicitarie di base (come il limite di frequenza).</li>
                 </ul>
 
                 <h3>9.3 Trasferimenti Internazionali di Dati</h3>
-                <p>Le informazioni elaborate da servizi di terze parti come Google AdMob possono essere trasferite e memorizzate in paesi al di fuori dello SEE, inclusi gli Stati Uniti. Google si affida alle Clausole Contrattuali Standard (SCC) approvate dalla Commissione Europea ed è certificata ai sensi dell'EU-US Data Privacy Framework per garantire un livello di protezione conforme. Allo stesso modo, la connessione Telegram comporta la trasmissione di dati direttamente ai server globali di Telegram.</p>
+                <p>Le informazioni elaborate da servizi di terze parti come Google AdMob e Google Firebase (Crashlytics e Analytics) possono essere trasferite e memorizzate in paesi al di fuori dello SEE, inclusi gli Stati Uniti. Google si affida alle Clausole Contrattuali Standard (SCC) approvate dalla Commissione Europea ed è certificata ai sensi dell'EU-US Data Privacy Framework per garantire un livello di protezione conforme. Allo stesso modo, la connessione Telegram comporta la trasmissione di dati direttamente ai server globali di Telegram.</p>
 
                 <h3>9.4 I Tuoi Diritti ai sensi del GDPR</h3>
                 <p>In qualità di interessato, disponi dei diritti di accesso (Art. 15), rettifica (Art. 16), cancellazione (Art. 17), limitazione (Art. 18), portabilità (Art. 20), opposizione (Art. 21) e del diritto di revocare il consenso (Art. 7(3)) in qualsiasi momento. Per esercitare questi diritti, puoi effettuare il logout dall'app, cancellare i dati dell'app o contattare l'indirizzo email del Titolare.</p>
